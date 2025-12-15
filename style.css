@@ -1,0 +1,299 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f2f4f7;
+}
+
+/* HEADER */
+.main-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+    background: #ffffff;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: bold;
+    color: #0054ff;
+}
+
+nav a {
+    margin: 0 15px;
+    font-size: 16px;
+    color: #333;
+    text-decoration: none;
+}
+
+.right-menu .login-btn {
+    background: none;
+    border: 1px solid #333;
+    padding: 6px 12px;
+    border-radius: 4px;
+}
+
+/* HERO SECTION */
+.hero {
+    background: url('https://images.unsplash.com/photo-1521295121783-8a321d551ad2') center/cover no-repeat;
+    height: 420px;
+    color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.hero-text h1 {
+    font-size: 38px;
+    margin-bottom: 10px;
+}
+
+/* BOOKING TABS */
+.booking-tabs {
+    display: flex;
+    justify-content: center;
+    background: #fff;
+    padding: 20px 0;
+    border-bottom: 1px solid #ddd;
+
+}
+
+.booking-tabs button {
+    border: none;
+    background: none;
+    margin: 0 20px;
+    font-size: 18px;
+    padding-bottom: 10px;
+    cursor: pointer;
+    color: #333;
+
+}
+
+.booking-tabs .active {
+    border-bottom: 3px solid #ffd400;
+}
+
+/* SEARCH CONTAINER */
+.search-container {
+    background: #003d5c;
+    color: #fff;
+    padding: 30px 40px;
+    width: 70%;
+    margin: -30px auto 50px;
+    border-radius: 12px;
+    position: relative;
+}
+
+.trip-options {
+    display: flex;
+    gap: 25px;
+    margin-bottom: 20px;
+}
+
+.search-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+}
+
+.field label {
+    display: block;
+    margin-bottom: 5px;
+    font-size: 14px;
+}
+
+.field input, .field select {
+    width: 100%;
+    padding: 10px;
+    border-radius: 6px;
+    border: none;
+    font-size: 15px;
+}
+
+.sub {
+    font-size: 12px;
+    opacity: 0.8;
+}
+
+.swap {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 22px;
+    color: yellow;
+}
+
+/* Fare types */
+.fare-types {
+    display: flex;
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.fare-types button {
+    padding: 10px 20px;
+    border-radius: 6px;
+    border: none;
+    cursor: pointer;
+}
+
+.fare-types .active {
+    background: #ffd400;
+}
+
+/* SEARCH BUTTON */
+.search-btn {
+    margin-top: 25px;
+    background: #ffd400;
+    border: none;
+    padding: 14px 45px;
+    font-size: 18px;
+    border-radius: 6px;
+    cursor: pointer;
+    float: right;
+}
+/* SEARCH BUTTON */
+.search-btn:hover {
+    background: #ffd400;
+    border: none;
+    padding: 14px 45px;
+    font-size: 18px;
+    border-radius: 6px;
+    cursor: pointer;
+    float: right;
+}
+
+.search-btn:active {
+    background: #ffd400;
+    border: none;
+    padding: 14px 45px;
+    font-size: 18px;
+    border-radius: 6px;
+    cursor: pointer;
+    float: right;
+}
+content {
+    margin-top: 20px;
+}
+.trending-section {
+  padding: 40px 0;
+}
+
+.trending-section h2 {
+  font-size: 22px;
+  margin-bottom: 16px;
+}
+
+.trending-row {
+  display: flex;
+  gap: 20px;
+  overflow-x: auto;
+  padding-bottom: 10px;
+}
+
+.flight-card {
+  min-width: 260px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  overflow: hidden;
+}
+
+.flight-card img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+}
+
+.flight-card h3 {
+  font-size: 16px;
+  margin: 12px;
+}
+
+.flight-card p {
+  font-size: 13px;
+  color: #555;
+  margin: 0 12px 12px;
+}
+
+.flight-card button {
+  margin: 0 12px 16px;
+  padding: 8px 14px;
+  background: #003b5c;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.flight-card button:hover {
+  background: #005a87;
+}
+.about-fastays-section {
+  background: #f7f7f7;
+  padding: 40px 0;
+  font-family: Arial, sans-serif;
+}
+
+.text-block {
+  max-width: 1200px;
+  margin: 0 auto 24px;
+}
+
+.text-block h3 {
+  font-size: 18px;
+  margin-bottom: 6px;
+  color: #000;
+}
+
+.text-block a {
+  color: #3b6db1;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.text-block p {
+  font-size: 14px;
+  color: #555;
+  line-height: 1.6;
+}
+
+.hotels-text {
+  color: #666;
+}
+
+.info-cards {
+  max-width: 1200px;
+  margin: 40px auto 0;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.info-card {
+  background: #fff;
+  border-radius: 10px;
+  padding: 24px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+.info-card h4 {
+  font-size: 16px;
+  margin-bottom: 12px;
+  color: #000;
+}
+
+.info-card p {
+  font-size: 14px;
+  color: #555;
+  line-height: 1.6;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .info-cards {
+    grid-template-columns: 1fr;
+  }
+}

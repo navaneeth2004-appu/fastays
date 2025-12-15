@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fastays – Flight Booking UI</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" 
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+<!-- ========== HEADER ========== -->
+<header class="main-header">
+    <div class="logo">Fastays</div>
+
+    <nav>
+        <a href="#"><i class="fa-solid fa-plane"></i> Flight</a>
+        <a href="#"><i class="fa-solid fa-hotel"></i> Hotel</a>
+        <a href="#"><i class="fa-solid fa-bus"></i> Bus</a>
+        <a href="#"><i class="fa-solid fa-box"></i> Packages</a>
+    </nav>
+
+    <div class="right-menu">
+        <span>IN</span>
+        <span>English</span>
+        <button class="login-btn">Sign In / Register</button>
+    </div>
+</header>
+
+<!-- ========== HERO SECTION ========== -->
+<section class="hero">
+    <div class="hero-text">
+        <h1>Discover Stays, Explore Destinations and Create Memories</h1>
+        <p>From luxurious getaways to adventurous escapes, Fastays ensures every trip feels like home.</p>
+    </div>
+</section>
+
+<!-- ========== BOOKING TABS ========== -->
+<div class="booking-tabs">
+    <button class="active"><i class="fa-solid fa-plane"></i> Book a Flight</button>
+    <button><i class="fa-solid fa-hotel"></i> Book a Stay</button>
+    <button><i class="fa-solid fa-bus"></i> Book a Bus</button>
+    <button><i class="fa-solid fa-box"></i> Book a Package</button>
+</div>
+
+<!-- ========== SEARCH BOX ========== -->
+<section class="search-container">
+
+    <!-- Trip Type -->
+    <div class="trip-options">
+        <label><input type="radio" name="trip" checked> One-Way</label>
+        <label><input type="radio" name="trip"> Round-Trip</label>
+        <label><input type="radio" name="trip"> Multi-Trip</label>
+    </div>
+
+    <div class="search-grid">
+
+        <!-- FROM -->
+        <div class="field">
+            <label>From City</label>
+            <input type="text" value="Bangalore (BLR)">
+            <span class="sub">Kempegowda International Airport</span>
+        </div>
+
+        <!-- SWAP -->
+        <div class="swap">
+            <i class="fa-solid fa-right-left"></i>
+        </div>
+
+        <!-- TO -->
+        <div class="field">
+            <label>To City</label>
+            <input type="text" value="Delhi (DEL)">
+            <span class="sub">Indira Gandhi Airport</span>
+        </div>
+
+        <!-- DEPART -->
+        <div class="field">
+            <label>Departure Date</label>
+            <input type="date" value="2025-11-14">
+        </div>
+
+        <!-- RETURN -->
+        <div class="field">
+            <label>Return</label>
+            <input type="text" disabled value="No Return">
+        </div>
+
+        <!-- TRAVELLERS -->
+        <div class="field">
+            <label>Traveller & Class</label>
+            <select>
+                <option>1 Traveller, All</option>
+            </select>
+        </div>
+
+    </div>
+
+    <!-- Fare Types -->
+    <div class="fare-types">
+        <button class="active">Regular</button>
+        <button>Student</button>
+        <button>Armed Forces</button>
+        <button>Senior Citizen</button>
+    </div>
+
+    <!-- Search Button -->
+    <button class="search-btn">SEARCH</button>
+    <section class="trending-section">
+
+  <!-- Domestic -->
+  <h2>Trending Flight Searches (Domestic)</h2>
+  <div class="trending-row">
+    <div class="flight-card">
+      <img src="https://media.istockphoto.com/id/1475568218/photo/the-india-gate-is-a-war-memorial-located-at-kartavya-path-new-delhi-india.jpg?s=612x612&w=0&k=20&c=gpsGqunmvZsOLAK5320GA6tUnSf6DpmeVcSEAqUmNKs=" alt="Delhi Mumbai">
+      <h3>Delhi ↔ Mumbai</h3>
+      <p>Departure: Delhi | Arrival: Mumbai</p>
+      <button>Book Now</button>
+    </div>
+
+    <div class="flight-card">
+      <img src="https://cdn.pixabay.com/photo/2020/02/04/20/27/delhi-4819243_1280.jpg" alt="Bangalore Delhi">
+      <h3>Bangalore ↔ Delhi</h3>
+      <p>Departure: Bangalore | Arrival: Delhi</p>
+      <button>Book Now</button>
+    </div>
+
+    <div class="flight-card">
+      <img src="https://cdn.pixabay.com/photo/2021/08/27/08/25/humayuns-tomb-6578116_1280.jpg" alt="Bangalore Mumbai">
+      <h3>Bangalore ↔ Mumbai</h3>
+      <p>Departure: Bangalore | Arrival: Mumbai</p>
+      <button>Book Now</button>
+    </div>
+
+    <div class="flight-card">
+      <img src="https://cdn.pixabay.com/photo/2020/01/25/12/38/badshahimosque-4792462_1280.jpg" alt="Bangalore Hyderabad">
+      <h3>Bangalore ↔ Hyderabad</h3>
+      <p>Departure: Bangalore | Arrival: Hyderabad</p>
+      <button>Book Now</button>
+    </div>
+  </div>
+
+  <!-- International -->
+  <h2>Trending Flight Searches (International)</h2>
+  <div class="trending-row">
+    <div class="flight-card">
+      <img src="https://cdn.pixabay.com/photo/2017/08/10/16/11/burj-al-arab-2624317_1280.jpg" alt="Mumbai Dubai">
+      <h3>Mumbai ↔ Dubai</h3>
+      <p>Departure: Mumbai | Arrival: Dubai</p>
+      <button>Book Now</button>
+    </div>
+
+    <div class="flight-card">
+      <img src="https://cdn.pixabay.com/photo/2019/12/27/09/57/dubai-4722074_1280.jpg" alt="Mumbai London">
+      <h3>Mumbai ↔ London</h3>
+      <p>Departure: Mumbai | Arrival: London</p>
+      <button>Book Now</button>
+    </div>
+
+    <div class="flight-card">
+      <img src="https://cdn.pixabay.com/photo/2017/04/12/00/51/tower-2223305_1280.jpg" alt="Delhi London">
+      <h3>Delhi ↔ London</h3>
+      <p>Departure: Delhi | Arrival: London</p>
+      <button>Book Now</button>
+    </div>
+
+    <div class="flight-card">
+      <img src="https://cdn.pixabay.com/photo/2023/01/06/00/45/london-7700173_1280.jpg" alt="Delhi Dubai">
+      <h3>Delhi ↔ Dubai</h3>
+      <p>Departure: Delhi | Arrival: Dubai</p>
+      <button>Book Now</button>
+    </div>
+  </div>
+
+</section>
+</section>
+
+<section class="about-fastays-section">
+
+  <div class="text-block">
+    <h3>About Fastays</h3>
+    <a href="#">About Us</a>
+  </div>
+
+  <div class="text-block">
+    <h3>About the Site</h3>
+    <p>
+      <a href="#">Contact Us</a>, 
+      <a href="#">Terms and Conditions</a>, 
+      <a href="#">Privacy Policy</a>, 
+      <a href="#">User Agreement</a> and 
+      <a href="#">Company Policies</a>, 
+      <a href="#">Refund</a>, 
+      <a href="#">amendment and cancellation</a>
+    </p>
+  </div>
+
+  <div class="text-block">
+    <h3>Top Hotels in India</h3>
+    <p class="hotels-text">
+      Fairmont Jaipur, ITC Grand Goa, Senses Fort Barwara, W Goa, Grand Hyatt Goa,
+      Shangri-La Bangalore, The Leela Mumbai, Taj Rishikesh, Grand Hyatt Mumbai,
+      Le Meridien Delhi, Rambagh Palace Jaipur, Leela Palace Chennai, The Taj Palace Udaipur,
+      JW Marriott Chandigarh, Alila Diwa Goa, Le Meridien Goa, Taj Lands End Mumbai,
+      The Oberoi Udaivilas, ITC Grand Chola, ITC Maurya New Delhi, Jai Mahal Palace Jaipur,
+      Taj Madikeri Resort & Spa, Park Hyatt Chennai, The Leela Palace Udaipur,
+      JW Marriott Mumbai Sahar, The Taj Coromandel Chennai, The Oberoi New Delhi,
+      ITC Maurya, The Leela Palace New Delhi, Taj West End Bengaluru,
+      The Taj Mahal Palace Mumbai, Best Hotels in India
+    </p>
+  </div>
+
+  <div class="info-cards">
+    <div class="info-card">
+      <h4>Why Fastays?</h4>
+      <p>
+        Fastays is a one-stop travel platform offering flights, hotels, holiday packages,
+        and buses with a seamless booking experience. It connects travelers with affordable,
+        quality-assured options and exclusive deals through trusted partners. Designed for
+        both individual and business needs, Fastays ensures transparency with clear refund
+        and cancellation policies.
+      </p>
+    </div>
+
+    <div class="info-card">
+      <h4>Booking Flights with Fastays</h4>
+      <p>
+        Fastays offers a seamless flight booking experience with competitive fares,
+        exclusive coupons, and transparent pricing. Enjoy benefits like free meals,
+        extra baggage, and flexible date changes on select bookings. The platform
+        supports multiple secure payment options and 24x7 customer support.
+      </p>
+    </div>
+
+    <div class="info-card">
+      <h4>Domestic Flights with Fastays</h4>
+      <p>
+        Booking domestic flights with Fastays ensures convenience, affordability,
+        and added value. Enjoy competitive fares, exclusive coupons, free add-ons,
+        and flexible rescheduling options. With 24x7 support and fast refunds,
+        Fastays makes domestic travel smooth and reliable.
+      </p>
+    </div>
+  </div>
+
+</section>
+
+</body>
+</html>
